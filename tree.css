@@ -1,0 +1,78 @@
+body{
+}
+#bogre{
+    width: 100%;
+    height: inherit;
+    z-index: -1;
+    position:absolute;
+    left: 0%;
+    top: 0%;
+}
+button{
+    position: absolute;
+    translate: -50% -50%;
+}
+#exp1{
+    left: 42vw;
+    top: calc(6/5 * 9vw);
+}
+#exp2{
+    left: 55.5vw;
+    top: calc(6/5 * 11vw);
+}
+#exp3{
+    left: 45.5vw;
+    top: calc(6/5 * 15vw);
+}
+#exp4{
+    left: 53vw;
+    top: calc(6/5 * 20.5vw);
+}
+#exp5{
+    left: 44.5vw;
+    top: calc(6/5 * 25vw);
+}
+#exp41{
+    left: 66vw;
+    top: calc(6/5 * 27vw);
+}
+#exp42{
+    left: 33.5vw;
+    top: calc(6/5 * 26.5vw);
+}
+#exp6{
+    left: 54.5vw;
+    top: calc(6/5 * 30.5vw); 
+}
+#exp7{
+    left: 49.5vw;
+    top: calc(6/5 * 35vw); 
+}
+#exp8{
+    left: 46vw;
+    top: calc(6/5 * 39vw); 
+}
+#exp9{
+    left: 50vw;
+    top: calc(6/5 * 46.5vw); 
+}
+#exp10{
+    left: 53vw;
+    top: calc(6/5 * 54vw); 
+}
+#exp11{
+    left: 47.5vw;
+    top: calc(6/5 * 63vw); 
+}
+#exp12{
+    left: 51vw;
+    top: calc(6/5 * 71vw); 
+}
+#exp13{
+    left: 49.5vw;
+    top: calc(6/5 * 80vw); 
+}
+#exp14{
+    left: 50vw;
+    top: calc(6/5 * 88.5vw); 
+}
